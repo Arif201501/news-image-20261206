@@ -251,8 +251,8 @@
     {
       "certainty": "OFFICIAL",
       "date": "5 Dec",
-      "detail": "BTC -67.6% from $126,200 peak; $3.6B liquidated, 497,530 traders wiped out; ETH $1,417, SOL $57.44.",
-      "headline": "BITCOIN CRASHES TO $40,833, LOWEST SINCE JAN 2024",
+      "detail": "Down 67.6% off the $126,200 top; liquidations hit $3.6B and 497,530 traders were wiped out, while ETH stood at $1,417 and SOL at $57.44.",
+      "headline": "BITCOIN PLUNGES TO $40,833 — CHEAPEST SINCE JANUARY 2024",
       "id": 1,
       "region": "Global",
       "source": "Cryptonews"
@@ -260,8 +260,8 @@
     {
       "certainty": "OFFICIAL",
       "date": "5 Dec",
-      "detail": "2 dead, 17 hurt in Kyiv; 12 dead across Ukraine; Kaniv dam hit.",
-      "headline": "RUSSIA HITS KYIV: 2 DEAD IN KYIV, 17 HURT",
+      "detail": "Two people were killed and 17 wounded in the capital; the nationwide toll reached 12 dead, and the Kaniv dam was struck.",
+      "headline": "RUSSIAN STRIKE ON KYIV LEAVES 2 DEAD, 17 INJURED",
       "id": 2,
       "region": "Eastern Europe",
       "source": "Reuters"
@@ -269,8 +269,8 @@
     {
       "certainty": "OFFICIAL",
       "date": "6 Dec",
-      "detail": "Premier League publishes full ruling in Man City charges case.",
-      "headline": "MAN CITY RULING: FULL 958 PAGES PUBLISHED",
+      "detail": "The Premier League has released the entire verdict covering the charges against Man City.",
+      "headline": "MAN CITY CASE: THE COMPLETE 958-PAGE VERDICT IS OUT",
       "id": 3,
       "region": "Western Europe",
       "source": "Premier League"
@@ -287,8 +287,8 @@
     {
       "certainty": "REPORTED",
       "date": "6 Dec",
-      "detail": "Drone hits 250m tower a day after Houthi threat; no injuries reported.",
-      "headline": "HOUTHI DRONE HITS RIYADH'S FAISALIAH TOWER",
+      "detail": "The drone struck the 250m tower one day after a Houthi warning; nobody was reported hurt.",
+      "headline": "HOUTHI DRONE SLAMS INTO RIYADH'S FAISALIAH TOWER",
       "id": 5,
       "region": "Middle East",
       "source": "Reuters"
@@ -296,8 +296,8 @@
     {
       "certainty": "OFFICIAL",
       "date": "5 Dec",
-      "detail": "220,000 people hit in 3 storm waves; WHO: meningitis cases 570, 4x last year; fuel nearly out.",
-      "headline": "GAZA WINTER FLOODS: 103,000+ TENTS SWAMPED",
+      "detail": "Three storm waves affected 220,000 people; the WHO counts 570 meningitis cases, four times last year's figure, and fuel is almost gone.",
+      "headline": "WINTER FLOODS SWAMP MORE THAN 103,000 TENTS IN GAZA",
       "id": 6,
       "region": "Middle East",
       "source": "Al Jazeera"
@@ -323,8 +323,8 @@
     {
       "certainty": "OFFICIAL",
       "date": "5 Dec",
-      "detail": "Payrolls -6,000 vs +90,000 expected; S&P -1.47%, Nasdaq -2.37%; Nvidia -7.8%, $270B wiped out.",
-      "headline": "US JOBS MISS, AI STOCKS SELL OFF ON WALL STREET",
+      "detail": "Payrolls fell 6,000 against a forecast gain of 90,000; the S&P slid 1.47% and the Nasdaq 2.37%, with Nvidia down 7.8% and $270B erased.",
+      "headline": "WEAK US JOBS DATA TRIGGERS AI STOCK SELLOFF",
       "id": 9,
       "region": "North America",
       "source": "Reuters"
@@ -332,8 +332,8 @@
     {
       "certainty": "OFFICIAL",
       "date": "5 Dec",
-      "detail": "Executed at same base where he killed 13 in 2009; US Supreme Court rejects final appeal.",
-      "headline": "FORT HOOD SHOOTER NIDAL HASAN EXECUTED BY FIRING SQUAD",
+      "detail": "He was put to death at the same base where he killed 13 people in 2009, after the US Supreme Court turned down his last appeal.",
+      "headline": "NIDAL HASAN PUT TO DEATH BY FIRING SQUAD AT FORT HOOD",
       "id": 10,
       "region": "North America",
       "source": "AP"
@@ -350,8 +350,8 @@
     {
       "certainty": "OFFICIAL",
       "date": "6 Dec",
-      "detail": "BTC closes $46,400, +7.8% on 6 Dec; $115M shorts squeezed to $47,000.",
-      "headline": "BITCOIN REBOUNDS 8% TO $46,400 ON SUNDAY",
+      "detail": "BTC ended at $46,400, up 7.8% on 6 Dec, as $115M in shorts were squeezed up to $47,000.",
+      "headline": "BITCOIN BOUNCES BACK 8% TO $46,400 ON SUNDAY",
       "id": 12,
       "region": "Global",
       "source": "Finnhub"
@@ -377,8 +377,8 @@
     {
       "certainty": "CLAIM",
       "date": "6 Dec",
-      "detail": "Commander Drapatyi: killed/missing fell 25% since July; Donbas front held.",
-      "headline": "UKRAINE CLAIMS TROOP LOSSES DOWN 25%",
+      "detail": "Commander Drapatyi says killed and missing fell 25% since July, with the Donbas front holding.",
+      "headline": "UKRAINE SAYS ITS TROOP LOSSES FELL 25%",
       "id": 15,
       "region": "Eastern Europe",
       "source": "Reuters"
@@ -404,8 +404,8 @@
     {
       "certainty": "OFFICIAL",
       "date": "6 Dec",
-      "detail": "All operations suspended after militants killed 8 hostages; mine shut.",
-      "headline": "BARRICK HALTS REKO DIQ MINE AFTER ATTACK",
+      "detail": "Every operation was suspended after militants killed 8 hostages, leaving the mine closed.",
+      "headline": "BARRICK SHUTS REKO DIQ MINE AFTER DEADLY ATTACK",
       "id": 18,
       "region": "South Asia",
       "source": "AP"
@@ -413,8 +413,8 @@
     {
       "certainty": "REPORTED",
       "date": "5 Dec",
-      "detail": "Boat capsizes in Mediterranean crossing; rescue and recovery operation under way.",
-      "headline": "MIGRANT BOAT SINKS OFF TUNISIA: 23 DEAD",
+      "detail": "The vessel capsized during a Mediterranean crossing, and a rescue and recovery effort is under way.",
+      "headline": "BOAT CARRYING MIGRANTS SINKS OFF TUNISIA, 23 DEAD",
       "id": 19,
       "region": "North Africa",
       "source": "SAMAA TV"
@@ -431,8 +431,8 @@
     {
       "certainty": "REPORTED",
       "date": "6 Dec",
-      "detail": "First joint appearance since return marred by tumult; convoy stoned.",
-      "headline": "MACHADO, GONZALEZ FACE TUMULT IN VENEZUELA",
+      "detail": "Their first joint appearance since returning was spoiled by unrest, with the convoy pelted with stones.",
+      "headline": "MACHADO AND GONZALEZ MET BY UNREST IN VENEZUELA",
       "id": 21,
       "region": "Latin America",
       "source": "FAZ"
@@ -449,8 +449,8 @@
     {
       "certainty": "OFFICIAL",
       "date": "4-5 Dec",
-      "detail": "Energy $124B, smart city $50B, 30+ MoUs; 2,500 delegates from 80 nations; PLN seeks 100 GW solar.",
-      "headline": "NEW ASIA FORUM BALI CLOSES WITH $194B PIPELINE",
+      "detail": "Energy deals totalled $124B and smart-city deals $50B across 30+ MoUs; 2,500 delegates came from 80 nations, and PLN is seeking 100 GW of solar.",
+      "headline": "BALI'S NEW ASIA FORUM ENDS WITH $194B IN DEALS",
       "id": 23,
       "region": "Southeast Asia",
       "source": "Caixin"
@@ -458,8 +458,8 @@
     {
       "certainty": "OFFICIAL",
       "date": "5 Dec",
-      "detail": "Caicedo, Emegha, Estevao score; Man Utd 3-1 Coventry; Villa fight back 3-3 vs Palace.",
-      "headline": "PREMIER LEAGUE: CHELSEA 3-0 LIVERPOOL",
+      "detail": "Goals from Caicedo, Emegha and Estevao; Man Utd beat Coventry 3-1, and Villa fought back for 3-3 against Palace.",
+      "headline": "CHELSEA THRASH LIVERPOOL 3-0 IN PREMIER LEAGUE",
       "id": 24,
       "region": "Western Europe",
       "source": "Sportradar"
@@ -476,8 +476,8 @@
     {
       "certainty": "OFFICIAL",
       "date": "6 Dec",
-      "detail": "Gukesh misses winning 25.a4 in 43 moves; Sindarov leads 6-4, 4 games left.",
-      "headline": "WORLD CHESS GAME 10: THRILLING DRAW, 6-4",
+      "detail": "Gukesh missed the winning 25.a4 over 43 moves; Sindarov leads 6-4 with 4 games remaining.",
+      "headline": "CHESS WORLD TITLE GAME 10 ENDS IN THRILLING DRAW, 6-4",
       "id": 26,
       "region": "Western Europe",
       "source": "Chess.com"
@@ -548,8 +548,8 @@
     {
       "certainty": "REPORTED",
       "date": "5 Dec",
-      "detail": "Reported test of space-based interception system; details scarce.",
-      "headline": "REUTERS: CHINA TESTS SATELLITE-BASED MISSILE INTERCEPT",
+      "detail": "A reported trial of a space-based interception system, with few details available.",
+      "headline": "CHINA REPORTEDLY TESTS SPACE-BASED MISSILE INTERCEPT",
       "id": 34,
       "region": "East Asia",
       "source": "Reuters"
@@ -593,8 +593,8 @@
     {
       "certainty": "OFFICIAL",
       "date": "6 Dec",
-      "detail": "Abde scores 99th-minute winner; Atletico led 2-0 and 5-4 before collapse.",
-      "headline": "BETIS BEAT ATLETICO 6-5 IN 11-GOAL THRILLER",
+      "detail": "Abde netted a 99th-minute winner after Atletico had led 2-0 and then 5-4 before collapsing.",
+      "headline": "BETIS EDGE ATLETICO 6-5 IN ELEVEN-GOAL CLASSIC",
       "id": 39,
       "region": "Western Europe",
       "source": "Reuters"
@@ -611,8 +611,8 @@
     {
       "certainty": "REPORTED",
       "date": "6 Dec",
-      "detail": "Landslide hits home in Santo Domingo amid heavy rains; roads closed.",
-      "headline": "LANDSLIDE KILLS FIVE CHILDREN IN ECUADOR",
+      "detail": "The landslide struck a home in Santo Domingo during heavy rain, and roads were closed.",
+      "headline": "ECUADOR LANDSLIDE KILLS FIVE CHILDREN",
       "id": 41,
       "region": "Latin America",
       "source": "Rio Times"
