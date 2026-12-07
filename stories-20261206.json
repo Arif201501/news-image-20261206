@@ -1,0 +1,684 @@
+{
+  "date": "2026-12-06",
+  "lead": "Bitcoin crashes to $40,833",
+  "pins": [
+    {
+      "lat": 50.4,
+      "lon": 30.5,
+      "name": "Kyiv"
+    },
+    {
+      "lat": 55.7,
+      "lon": 37.6,
+      "name": "Moscow"
+    },
+    {
+      "lat": 54.9,
+      "lon": 43.3,
+      "name": "Sarov"
+    },
+    {
+      "lat": 25.3,
+      "lon": 51.5,
+      "name": "Doha"
+    },
+    {
+      "lat": 26.6,
+      "lon": 56.5,
+      "name": "Hormuz"
+    },
+    {
+      "lat": 24.7,
+      "lon": 46.7,
+      "name": "Riyadh"
+    },
+    {
+      "lat": 31.5,
+      "lon": 34.5,
+      "name": "Gaza"
+    },
+    {
+      "lat": 29.1,
+      "lon": 62.2,
+      "name": "Reko Diq"
+    },
+    {
+      "lat": 26.1,
+      "lon": 119.3,
+      "name": "Fujian"
+    },
+    {
+      "lat": 27.7,
+      "lon": 85.3,
+      "name": "Kathmandu"
+    },
+    {
+      "lat": 36.8,
+      "lon": 10.2,
+      "name": "Tunis"
+    },
+    {
+      "lat": 23.1,
+      "lon": -82.4,
+      "name": "Havana"
+    },
+    {
+      "lat": 10.5,
+      "lon": -66.9,
+      "name": "Caracas"
+    },
+    {
+      "lat": -25.3,
+      "lon": -57.6,
+      "name": "Asuncion"
+    },
+    {
+      "lat": 41.3,
+      "lon": 19.8,
+      "name": "Tirana"
+    },
+    {
+      "lat": 51.5,
+      "lon": -0.1,
+      "name": "London"
+    },
+    {
+      "lat": 59.4,
+      "lon": 24.7,
+      "name": "Tallinn"
+    },
+    {
+      "lat": 31.1,
+      "lon": -97.8,
+      "name": "Fort Hood"
+    },
+    {
+      "lat": 38.9,
+      "lon": -77.0,
+      "name": "Washington"
+    },
+    {
+      "lat": 40.7,
+      "lon": -74.0,
+      "name": "New York"
+    },
+    {
+      "lat": 46.2,
+      "lon": 6.1,
+      "name": "Geneva"
+    },
+    {
+      "lat": 28.6,
+      "lon": 77.2,
+      "name": "New Delhi"
+    },
+    {
+      "lat": -8.7,
+      "lon": 115.2,
+      "name": "Bali"
+    },
+    {
+      "lat": -33.9,
+      "lon": 151.2,
+      "name": "Sydney"
+    },
+    {
+      "lat": -15.79,
+      "lon": -47.88,
+      "name": "Brasilia"
+    },
+    {
+      "lat": -0.25,
+      "lon": -79.17,
+      "name": "Ecuador"
+    },
+    {
+      "lat": 54.98,
+      "lon": -1.61,
+      "name": "Newcastle"
+    },
+    {
+      "lat": 15.35,
+      "lon": 44.21,
+      "name": "Sanaa"
+    }
+  ],
+  "regions": [
+    {
+      "name": "NORTH AMERICA",
+      "count": 8
+    },
+    {
+      "name": "LATIN AMERICA",
+      "count": 3
+    },
+    {
+      "name": "WESTERN EUROPE",
+      "count": 10
+    },
+    {
+      "name": "EASTERN EUROPE",
+      "count": 3
+    },
+    {
+      "name": "MIDDLE EAST",
+      "count": 9
+    },
+    {
+      "name": "NORTH AFRICA",
+      "count": 1
+    },
+    {
+      "name": "SOUTH ASIA",
+      "count": 3
+    },
+    {
+      "name": "EAST ASIA",
+      "count": 1
+    },
+    {
+      "name": "SOUTHEAST ASIA",
+      "count": 1
+    },
+    {
+      "name": "GLOBAL MARKETS",
+      "count": 2
+    }
+  ],
+  "scenes": [
+    {
+      "kind": "chart",
+      "n": 1,
+      "title": "BTC CHART CRASH"
+    },
+    {
+      "kind": "kyiv",
+      "n": 2,
+      "title": "KYIV UNDER FIRE"
+    },
+    {
+      "kind": "mine",
+      "n": 3,
+      "title": "REKO DIQ MINE"
+    },
+    {
+      "kind": "jet",
+      "n": 4,
+      "title": "F-16 + DRONE BOAT"
+    },
+    {
+      "kind": "kyiv",
+      "n": 5,
+      "title": "FAISALIAH TOWER"
+    },
+    {
+      "kind": "tents",
+      "n": 6,
+      "title": "GAZA TENTS FLOOD"
+    },
+    {
+      "kind": "podium",
+      "n": 7,
+      "title": "MI6 AT DOHA"
+    },
+    {
+      "kind": "missile",
+      "n": 8,
+      "title": "RIYADH INTERCEPT"
+    },
+    {
+      "kind": "stocks",
+      "n": 9,
+      "title": "WALL ST SELL-OFF"
+    },
+    {
+      "kind": "scales",
+      "n": 10,
+      "title": "FORT HOOD JUSTICE"
+    },
+    {
+      "kind": "scales",
+      "n": 11,
+      "title": "BOLSONARO COURT"
+    },
+    {
+      "kind": "chess",
+      "n": 12,
+      "title": "CHESS IN GENEVA"
+    }
+  ],
+  "stories": [
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "BTC -67.6% from $126,200 peak; $3.6B liquidated, 497,530 traders wiped out; ETH $1,417, SOL $57.44.",
+      "headline": "BITCOIN CRASHES TO $40,833, LOWEST SINCE JAN 2024",
+      "id": 1,
+      "region": "Global",
+      "source": "Cryptonews"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "2 dead, 17 hurt in Kyiv; 12 dead across Ukraine; Kaniv dam hit.",
+      "headline": "RUSSIA HITS KYIV: 2 DEAD IN KYIV, 17 HURT",
+      "id": 2,
+      "region": "Eastern Europe",
+      "source": "Reuters"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "6 Dec",
+      "detail": "Premier League publishes full ruling in Man City charges case.",
+      "headline": "MAN CITY RULING: FULL 958 PAGES PUBLISHED",
+      "id": 3,
+      "region": "Western Europe",
+      "source": "Premier League"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "6 Dec",
+      "detail": "4 Dec Hormuz loss caused by incorrect targeting by another US aircraft.",
+      "headline": "CENTCOM: F-16 DOWNED BY OWN JET'S BAD AIM",
+      "id": 4,
+      "region": "Middle East",
+      "source": "CENTCOM"
+    },
+    {
+      "certainty": "REPORTED",
+      "date": "6 Dec",
+      "detail": "Drone hits 250m tower a day after Houthi threat; no injuries reported.",
+      "headline": "HOUTHI DRONE HITS RIYADH'S FAISALIAH TOWER",
+      "id": 5,
+      "region": "Middle East",
+      "source": "Reuters"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "220,000 people hit in 3 storm waves; WHO: meningitis cases 570, 4x last year; fuel nearly out.",
+      "headline": "GAZA WINTER FLOODS: 103,000+ TENTS SWAMPED",
+      "id": 6,
+      "region": "Middle East",
+      "source": "Al Jazeera"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "Blaise Metreweli at Doha Forum: 1.6M total casualties; Russia gained just 0.3% of Ukraine in 2026.",
+      "headline": "MI6 CHIEF: 600,000+ RUSSIAN TROOPS KILLED IN UKRAINE",
+      "id": 7,
+      "region": "Western Europe",
+      "source": "CNN"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "Saudi-led coalition downs ballistic missile and drone; Farasan port pier also struck, no casualties.",
+      "headline": "HOUTHI MISSILE TOWARD RIYADH INTERCEPTED",
+      "id": 8,
+      "region": "Middle East",
+      "source": "Reuters"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "Payrolls -6,000 vs +90,000 expected; S&P -1.47%, Nasdaq -2.37%; Nvidia -7.8%, $270B wiped out.",
+      "headline": "US JOBS MISS, AI STOCKS SELL OFF ON WALL STREET",
+      "id": 9,
+      "region": "North America",
+      "source": "Reuters"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "Executed at same base where he killed 13 in 2009; US Supreme Court rejects final appeal.",
+      "headline": "FORT HOOD SHOOTER NIDAL HASAN EXECUTED BY FIRING SQUAD",
+      "id": 10,
+      "region": "North America",
+      "source": "AP"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "UN ambassador starts 1 Jan 2027; third senior comms pick of Trump's second term.",
+      "headline": "TRUMP NAMES MIKE WALTZ WHITE HOUSE PRESS SECRETARY",
+      "id": 11,
+      "region": "North America",
+      "source": "AP"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "6 Dec",
+      "detail": "BTC closes $46,400, +7.8% on 6 Dec; $115M shorts squeezed to $47,000.",
+      "headline": "BITCOIN REBOUNDS 8% TO $46,400 ON SUNDAY",
+      "id": 12,
+      "region": "Global",
+      "source": "Finnhub"
+    },
+    {
+      "certainty": "REPORTED",
+      "date": "5 Dec",
+      "detail": "Statement amid US-Iran war; calls for negotiated path as fighting continues in the strait.",
+      "headline": "UN CHIEF: HORMUZ CAN REOPEN IF US RESPECTS IRAN NUCLEAR RIGHTS",
+      "id": 13,
+      "region": "Middle East",
+      "source": "Reuters"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "Iran cannot strike US soil but can hit US bases; urges negotiated solution.",
+      "headline": "IRAN FM ARAGHCHI AT DOHA FORUM: US WAR AIMS FAILED",
+      "id": 14,
+      "region": "Middle East",
+      "source": "Al Jazeera"
+    },
+    {
+      "certainty": "CLAIM",
+      "date": "6 Dec",
+      "detail": "Commander Drapatyi: killed/missing fell 25% since July; Donbas front held.",
+      "headline": "UKRAINE CLAIMS TROOP LOSSES DOWN 25%",
+      "id": 15,
+      "region": "Eastern Europe",
+      "source": "Reuters"
+    },
+    {
+      "certainty": "REPORTED",
+      "date": "5 Dec",
+      "detail": "NYT: Iranian drones and missiles hit 15+ merchant ships leaving strait under US escort in Nov.",
+      "headline": "HORMUZ FIGHTING MOST INTENSE SINCE SUMMER",
+      "id": 16,
+      "region": "Middle East",
+      "source": "NYT"
+    },
+    {
+      "certainty": "REPORTED",
+      "date": "5 Dec",
+      "detail": "Senator Warren urges Congress to cut Iran war funding amid budget standoff.",
+      "headline": "US DEMOCRATS SEEK IRAN WAR LEVERAGE IN SHUTDOWN TALKS",
+      "id": 17,
+      "region": "North America",
+      "source": "WH News"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "6 Dec",
+      "detail": "All operations suspended after militants killed 8 hostages; mine shut.",
+      "headline": "BARRICK HALTS REKO DIQ MINE AFTER ATTACK",
+      "id": 18,
+      "region": "South Asia",
+      "source": "AP"
+    },
+    {
+      "certainty": "REPORTED",
+      "date": "5 Dec",
+      "detail": "Boat capsizes in Mediterranean crossing; rescue and recovery operation under way.",
+      "headline": "MIGRANT BOAT SINKS OFF TUNISIA: 23 DEAD",
+      "id": 19,
+      "region": "North Africa",
+      "source": "SAMAA TV"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "6 Dec",
+      "detail": "Hume penalty seals 1-0 win at St James' Park; Dedic sent off.",
+      "headline": "SUNDERLAND WIN TYNE-WEAR DERBY AT NEWCASTLE",
+      "id": 20,
+      "region": "Western Europe",
+      "source": "Sportradar"
+    },
+    {
+      "certainty": "REPORTED",
+      "date": "6 Dec",
+      "detail": "First joint appearance since return marred by tumult; convoy stoned.",
+      "headline": "MACHADO, GONZALEZ FACE TUMULT IN VENEZUELA",
+      "id": 21,
+      "region": "Latin America",
+      "source": "FAZ"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "India now holds 17 intangible heritage entries after henna inscription.",
+      "headline": "HENNA JOINS UNESCO HERITAGE LIST",
+      "id": 22,
+      "region": "South Asia",
+      "source": "Daily Jagran"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "4-5 Dec",
+      "detail": "Energy $124B, smart city $50B, 30+ MoUs; 2,500 delegates from 80 nations; PLN seeks 100 GW solar.",
+      "headline": "NEW ASIA FORUM BALI CLOSES WITH $194B PIPELINE",
+      "id": 23,
+      "region": "Southeast Asia",
+      "source": "Caixin"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "Caicedo, Emegha, Estevao score; Man Utd 3-1 Coventry; Villa fight back 3-3 vs Palace.",
+      "headline": "PREMIER LEAGUE: CHELSEA 3-0 LIVERPOOL",
+      "id": 24,
+      "region": "Western Europe",
+      "source": "Sportradar"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "Villarreal 3-1 Real Sociedad; Rayo Vallecano 2-1 Levante in Saturday fixtures.",
+      "headline": "LA LIGA: BARCELONA 4-1 CELTA VIGO",
+      "id": 25,
+      "region": "Western Europe",
+      "source": "Alfath News"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "6 Dec",
+      "detail": "Gukesh misses winning 25.a4 in 43 moves; Sindarov leads 6-4, 4 games left.",
+      "headline": "WORLD CHESS GAME 10: THRILLING DRAW, 6-4",
+      "id": 26,
+      "region": "Western Europe",
+      "source": "Chess.com"
+    },
+    {
+      "certainty": "REPORTED",
+      "date": "5 Dec",
+      "detail": "Report documents abuse of religious by their superiors; Vatican under pressure to act.",
+      "headline": "VATICAN REPORT: NUNS AND MONKS ABUSED BY SUPERIORS",
+      "id": 27,
+      "region": "Western Europe",
+      "source": "WH News"
+    },
+    {
+      "certainty": "REPORTED",
+      "date": "6 Dec",
+      "detail": "Opposition leader tells president he has a government; Knesset vote expected Wed.",
+      "headline": "EISENKOT FORMS GOVERNMENT TO OUST NETANYAHU",
+      "id": 28,
+      "region": "Middle East",
+      "source": "i24NEWS"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "6 Dec",
+      "detail": "Trump posts rates 'far too high', blames Fed for 'dead' housing market.",
+      "headline": "TRUMP DEMANDS GIANT FED RATE CUT",
+      "id": 29,
+      "region": "North America",
+      "source": "Truth Social"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "Beats Chris Van Hollen to keep majority leader post in Senate vote.",
+      "headline": "SCHUMER RE-ELECTED SENATE DEMOCRATIC LEADER 38-12",
+      "id": 30,
+      "region": "North America",
+      "source": "WH News"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "Rob Bonta halts defence of capital punishment in court with immediate effect.",
+      "headline": "CALIFORNIA AG WILL NO LONGER DEFEND DEATH PENALTY",
+      "id": 31,
+      "region": "North America",
+      "source": "Hansen Intel"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "Ex-Trump national security adviser convicted of mishandling classified material.",
+      "headline": "JOHN BOLTON SENTENCED TO 6 MONTHS IN PRISON",
+      "id": 32,
+      "region": "North America",
+      "source": "WH News"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "6 Dec",
+      "detail": "Spurs hold leaders; Arsenal stay 4 points clear of Man City.",
+      "headline": "TOTTENHAM 1-1 ARSENAL IN NORTH LONDON DERBY",
+      "id": 33,
+      "region": "Western Europe",
+      "source": "Sportradar"
+    },
+    {
+      "certainty": "REPORTED",
+      "date": "5 Dec",
+      "detail": "Reported test of space-based interception system; details scarce.",
+      "headline": "REUTERS: CHINA TESTS SATELLITE-BASED MISSILE INTERCEPT",
+      "id": 34,
+      "region": "East Asia",
+      "source": "Reuters"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5 Dec",
+      "detail": "Without coordinated oversight AI could become a threat, he tells the BBC.",
+      "headline": "AI PIONEER JAAN TALLINN WARNS GOVERNMENTS MUST ACT NOW",
+      "id": 35,
+      "region": "Western Europe",
+      "source": "BBC"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "6 Dec",
+      "detail": "Nafiz Sobaih killed in dawn Gaza City strike; 6 dead incl. 2 children, 12 hurt.",
+      "headline": "ISRAEL KILLS HAMAS MILITARY CHIEF IN GAZA",
+      "id": 36,
+      "region": "Middle East",
+      "source": "AP"
+    },
+    {
+      "certainty": "REPORTED",
+      "date": "6 Dec",
+      "detail": "Top court leans to uphold law cutting ex-president's 27-year sentence.",
+      "headline": "BRAZIL COURT BACKS BOLSONARO SENTENCE CUT",
+      "id": 37,
+      "region": "Latin America",
+      "source": "SCMP"
+    },
+    {
+      "certainty": "REPORTED",
+      "date": "5 Dec",
+      "detail": "Demonstrators take to streets of Albanian capital calling for prime minister to quit.",
+      "headline": "CLASHES IN TIRANA AS PROTESTERS DEMAND PM RAMA RESIGN",
+      "id": 38,
+      "region": "Eastern Europe",
+      "source": "WH News"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "6 Dec",
+      "detail": "Abde scores 99th-minute winner; Atletico led 2-0 and 5-4 before collapse.",
+      "headline": "BETIS BEAT ATLETICO 6-5 IN 11-GOAL THRILLER",
+      "id": 39,
+      "region": "Western Europe",
+      "source": "Reuters"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "date": "5-6 Dec",
+      "detail": "India-Angola sign 7 MoUs; India ranks 52nd in first India-led governance index; SpiceJet in trouble.",
+      "headline": "INDIA ROUNDUP: MODI AT DGP MEET, KL RAHUL ODI VICE-CAPTAIN",
+      "id": 40,
+      "region": "South Asia",
+      "source": "Daily Jagran"
+    },
+    {
+      "certainty": "REPORTED",
+      "date": "6 Dec",
+      "detail": "Landslide hits home in Santo Domingo amid heavy rains; roads closed.",
+      "headline": "LANDSLIDE KILLS FIVE CHILDREN IN ECUADOR",
+      "id": 41,
+      "region": "Latin America",
+      "source": "Rio Times"
+    }
+  ],
+  "timeline": [
+    {
+      "utc": "5 Dec 03:45",
+      "event": "First blasts in Kyiv; overnight missile attack"
+    },
+    {
+      "utc": "5 Dec AM",
+      "event": "Saudi coalition intercepts Houthi missile to Riyadh"
+    },
+    {
+      "utc": "5 Dec 13:09",
+      "event": "Bitcoin intraday low $40,833 (Binance)"
+    },
+    {
+      "utc": "5 Dec noon",
+      "event": "MI6 chief speaks at Doha Forum; Hasan executed"
+    },
+    {
+      "utc": "5 Dec PM",
+      "event": "Chelsea 3-0 Liverpool; 7 Premier League games"
+    },
+    {
+      "utc": "5 Dec 17:39",
+      "event": "Gaza floods: 103,000 tents swamped"
+    },
+    {
+      "utc": "6 Dec dawn",
+      "event": "Israel kills Hamas military chief in Gaza"
+    },
+    {
+      "utc": "6 Dec AM",
+      "event": "Bitcoin squeezes to $47,000; $115M shorts out"
+    },
+    {
+      "utc": "6 Dec",
+      "event": "Houthi drone hits Faisaliah Tower, Riyadh"
+    },
+    {
+      "utc": "6 Dec",
+      "event": "CENTCOM: F-16 lost to own jet's bad targeting"
+    },
+    {
+      "utc": "6 Dec",
+      "event": "Barrick halts all Reko Diq operations"
+    },
+    {
+      "utc": "6 Dec",
+      "event": "Trump demands giant Fed rate cut"
+    },
+    {
+      "utc": "6 Dec",
+      "event": "Eisenkot tells president he formed a government"
+    },
+    {
+      "utc": "6 Dec",
+      "event": "Brazil court backs Bolsonaro sentence cut"
+    },
+    {
+      "utc": "6 Dec PM",
+      "event": "Chess WCC Game 10: 43-move draw, Sindarov 6-4"
+    }
+  ],
+  "title_date": "Sunday 6 December 2026"
+}
